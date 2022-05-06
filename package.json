@@ -12,5 +12,8 @@
     "grunt-remove": "^0.1.0",
     "load-grunt-tasks": "^0.6.0",
     "time-grunt": "^1.0.0"
+  },
+  "optionalDependencies": {
+    "mautic": "github:tanvirnabil/mautic-org#2d01d9ca29bc38d72d013f630918837a8221d7f7"
   }
 }
